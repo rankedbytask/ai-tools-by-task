@@ -1,0 +1,18 @@
+{
+  "name": "ai-tools-by-task",
+  "description": "A curated list of AI tools grouped by task, with rankings and a short explanation for each pick.",
+  "homepage": "https://rankedbytask.com",
+  "topics": [
+    "ai",
+    "ai-tools",
+    "awesome-list",
+    "artificial-intelligence",
+    "writing",
+    "image-generation",
+    "video-generation",
+    "coding-assistant",
+    "research",
+    "automation"
+  ],
+  "social_preview": "assets/header.png"
+}
