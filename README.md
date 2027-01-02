@@ -71,6 +71,7 @@ Some tools write new drafts; others are better at editing text you already have.
 3. **[Gemini](https://rankedbytask.com/tools/gemini)** — Convenient for writing when your documents and email are in Google Docs and Gmail.
 4. **[Grammarly](https://rankedbytask.com/tools/grammarly)** — Edits existing writing for grammar, clarity and tone. It is primarily an editing tool.
 5. **[Notion AI](https://rankedbytask.com/tools/notion-ai)** — Summarizes, rewrites and cleans up pages directly inside Notion.
+6. [Seb AI](https://sebaioffical.lovable.app) — Free AI chat with no sign-up needed, with free S1 Mini/S1/S1 Pro/S2/Coder/S3 models and premium S4/S4.1; Studio at /webstudio and an API with tools and reasoning.
 
 [See the current list and full explanations](https://rankedbytask.com/best/writing).
 
